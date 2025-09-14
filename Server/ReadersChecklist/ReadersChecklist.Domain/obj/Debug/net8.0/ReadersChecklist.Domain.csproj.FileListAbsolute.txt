@@ -1,0 +1,11 @@
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\bin\Debug\net8.0\ReadersChecklist.Domain.deps.json
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\bin\Debug\net8.0\ReadersChecklist.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\bin\Debug\net8.0\ReadersChecklist.Domain.pdb
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\refint\ReadersChecklist.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ReadersChecklist.Domain.pdb
+C:\Users\Admin\OneDrive\Desktop\Surya\ReadersChecklist\Server\ReadersChecklist\ReadersChecklist.Domain\obj\Debug\net8.0\ref\ReadersChecklist.Domain.dll

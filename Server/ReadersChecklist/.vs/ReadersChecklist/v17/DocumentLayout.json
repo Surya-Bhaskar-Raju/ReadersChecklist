@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1299E4F1-E939-4A40-97BE-86DDC31F3268}|ReadersChecklist.Infrastructure\\ReadersChecklist.Infrastructure.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1299E4F1-E939-4A40-97BE-86DDC31F3268}|ReadersChecklist.Infrastructure\\ReadersChecklist.Infrastructure.csproj|solutionrelative:readerschecklist.infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\journal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\journal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\series.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\series.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\booktrope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\booktrope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\trope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\trope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\bookgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\bookgenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\surya\\readerschecklist\\server\\readerschecklist\\readerschecklist.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45236C00-A451-470B-A159-BF610B12E01E}|ReadersChecklist.Domain\\ReadersChecklist.Domain.csproj|solutionrelative:readerschecklist.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "ReadersChecklist.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwBQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:45:28.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Journal.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Journal.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Journal.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Journal.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Journal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:42:31.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Series.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Series.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Series.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Series.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Series.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:41:48.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookTrope.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\BookTrope.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\BookTrope.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\BookTrope.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\BookTrope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:41:33.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Trope.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Trope.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Trope.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Trope.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Trope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:41:11.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookGenre.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\BookGenre.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\BookGenre.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\BookGenre.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\BookGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:40:07.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Genre.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Genre.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Genre.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:39:21.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Author.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Author.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Author.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:32:44.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Book.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\Book.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\Book.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\Book.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:15:51.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\User.cs",
+              "RelativeDocumentMoniker": "ReadersChecklist.Domain\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\Surya\\ReadersChecklist\\Server\\ReadersChecklist\\ReadersChecklist.Domain\\User.cs",
+              "RelativeToolTip": "ReadersChecklist.Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:13:55.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
